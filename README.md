@@ -111,7 +111,6 @@ output/
         ├── bass.wav
         ├── drums.wav
         ├── other.wav
-        ├── vocals.wav
         └── no_vocals.wav
 ```
 
