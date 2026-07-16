@@ -7,7 +7,6 @@ Simple Python tool for separating vocals and instrumental tracks from MP3 files 
 - Separate vocals from music
 - Generate individual audio stems:
   - vocals.wav
-  - no_vocals.wav
   - bass.wav
   - drums.wav
   - other.wav
