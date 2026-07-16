@@ -29,7 +29,7 @@ Simple Python tool for separating vocals and instrumental tracks from MP3 files 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/vukdz/voice_extract.git
+git clone https://github.com/vukdz/audio-separator.git
 cd voice_extract
 ```
 
@@ -111,7 +111,7 @@ output/
         ├── bass.wav
         ├── drums.wav
         ├── other.wav
-        └── no_vocals.wav
+        └── vocals.wav
 ```
 
 ---
@@ -119,7 +119,7 @@ output/
 ## Project Structure
 
 ```
-voice_extract/
+audio-separator/
 │
 ├── input/
 │   └── .gitkeep
